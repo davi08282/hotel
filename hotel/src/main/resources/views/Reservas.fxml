@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="500.0"
+            prefWidth="700.0"
+
+            xmlns=""
+
+            xmlns:fx=""
+
+            fx:controller="com.davi.hotel.controller.ReservaController">
+
+    <Label layoutX="280.0"
+           layoutY="20.0"
+           text="RESERVAS"/>
+
+    <TextField fx:id="txtHospedeId"
+               layoutX="50.0"
+               layoutY="70.0"
+               promptText="ID Hóspede"/>
+
+    <TextField fx:id="txtQuartoId"
+               layoutX="250.0"
+               layoutY="70.0"
+               promptText="ID Quarto"/>
+
+    <DatePicker fx:id="dpCheckIn"
+                layoutX="50.0"
+                layoutY="130.0"/>
+
+    <DatePicker fx:id="dpCheckOut"
+                layoutX="250.0"
+                layoutY="130.0"/>
+
+    <Button layoutX="50.0"
+            layoutY="200.0"
+            text="Reservar"
+            onAction="#fazerReserva"/>
+
+    <Button layoutX="170.0"
+            layoutY="200.0"
+            text="Listar"
+            onAction="#listarReservas"/>
+
+</AnchorPane>

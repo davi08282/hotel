@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="500.0"
+            prefWidth="700.0"
+
+            xmlns=""
+
+            xmlns:fx=""
+
+            fx:controller="com.davi.hotel.controller.QuartoController">
+
+    <!-- TÍTULO -->
+    <Label layoutX="300.0"
+           layoutY="20.0"
+           text="QUARTOS" />
+
+    <!-- CAMPO NÚMERO -->
+    <TextField fx:id="txtNumero"
+               layoutX="50.0"
+               layoutY="70.0"
+               prefWidth="150.0"
+               promptText="Número do quarto" />
+
+    <!-- TIPO -->
+    <ComboBox fx:id="cbTipo"
+              layoutX="230.0"
+              layoutY="70.0"
+              prefWidth="150.0"
+              promptText="Tipo do quarto" />
+
+    <!-- DIÁRIA -->
+    <TextField fx:id="txtDiaria"
+               layoutX="410.0"
+               layoutY="70.0"
+               prefWidth="150.0"
+               promptText="Valor da diária" />
+
+    <!-- STATUS -->
+    <ComboBox fx:id="cbStatus"
+              layoutX="50.0"
+              layoutY="130.0"
+              prefWidth="150.0"
+              promptText="Status" />
+
+    <!-- BOTÃO SALVAR -->
+    <Button layoutX="50.0"
+            layoutY="190.0"
+            mnemonicParsing="false"
+            onAction="#salvarQuarto"
+            text="Salvar" />
+
+    <!-- BOTÃO ATUALIZAR -->
+    <Button layoutX="150.0"
+            layoutY="190.0"
+            mnemonicParsing="false"
+            onAction="#atualizarQuarto"
+            text="Atualizar" />
+
+    <!-- BOTÃO EXCLUIR -->
+    <Button layoutX="270.0"
+            layoutY="190.0"
+            mnemonicParsing="false"
+            onAction="#excluirQuarto"
+            text="Excluir" />
+
+    <!-- BOTÃO LISTAR -->
+    <Button layoutX="370.0"
+            layoutY="190.0"
+            mnemonicParsing="false"
+            onAction="#listarQuartos"
+            text="Listar" />
+
+    <!-- TABELA -->
+    <TableView fx:id="tableQuartos"
+               layoutX="50.0"
+               layoutY="250.0"
+               prefHeight="200.0"
+               prefWidth="600.0">
+
+        <columns>
+
+            <TableColumn fx:id="colId"
+                         prefWidth="60.0"
+                         text="ID" />
+
+            <TableColumn fx:id="colNumero"
+                         prefWidth="100.0"
+                         text="Número" />
+
+            <TableColumn fx:id="colTipo"
+                         prefWidth="120.0"
+                         text="Tipo" />
+
+            <TableColumn fx:id="colDiaria"
+                         prefWidth="120.0"
+                         text="Diária" />
+
+            <TableColumn fx:id="colStatus"
+                         prefWidth="150.0"
+                         text="Status" />
+
+        </columns>
+
+    </TableView>
+
+</AnchorPane>

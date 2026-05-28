@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="10"
+      alignment="CENTER"
+
+      xmlns=""
+
+      xmlns:fx=""
+
+      fx:controller="com.davi.hotel.controller.CheckOutController">
+
+    <Label text="CHECK-OUT"/>
+
+    <TextField fx:id="txtReservaId"
+               promptText="ID Reserva"/>
+
+    <Button text="Fazer Check-Out"
+            onAction="#realizarCheckOut"/>
+
+</VBox>
